@@ -8,30 +8,39 @@ Las imágenes con texto (nombres de zonas y jefes, etiquetas de los menús y tut
 ## Instalar
 
 <!-- loc:install -->
-Necesitas tu propia copia del juego en Steam, con el idioma en inglés, y Python 3.8 o superior (en Windows, descárgalo de [python.org](https://www.python.org/downloads/) y, al instalarlo, marca **Add python.exe to PATH**; en Linux y Steam Deck ya viene instalado).
+**Requisitos:**
+
+- Copia propia del juego en Steam, con el idioma configurado en inglés.
+- **Python 3.8 o superior** (ya incluido en Linux y Steam Deck; en Windows descárgalo de [python.org](https://www.python.org/downloads/) marcando **Add python.exe to PATH**).
 
 **Windows:**
 
-1. Descarga **Celceta-ESP-…-windows.zip** de la [última versión](https://github.com/nox-traducciones/ys-memories-of-celceta/releases/latest).
-2. Descomprímelo dentro de la carpeta del juego (junto a `lang` y `Ysc_dx11.exe`). Para abrirla: en Steam, clic derecho en el juego > **Administrar** > **Explorar archivos locales**. Si lo descomprimes en otro lugar, el instalador busca el juego en tus bibliotecas de Steam.
-3. En la carpeta **Celceta-ESP**, haz doble clic en **install.bat**.
-4. Abre el juego con el idioma en inglés: el texto aparece en español.
+1. Descarga `Celceta-ESP-…-windows.zip` de la [última versión](https://github.com/nox-traducciones/ys-memories-of-celceta/releases/latest).
+2. Descomprímelo dentro de la carpeta del juego, junto a `lang` y `Ysc_dx11.exe`.
+3. Entra en `Celceta-ESP` y haz doble clic en `install.bat`.
+4. Abre el juego con el idioma en **English** para verlo en español.
+
+- Para abrir la carpeta en Steam: clic derecho en el juego > **Administrar** > **Explorar archivos locales**. Si lo descomprimes en otro lugar, el instalador intenta ubicar tu biblioteca de Steam.
 
 <details>
 <summary>Linux y Steam Deck</summary>
 
-1. Descarga **Celceta-ESP-…-linux.tar.gz** de la [última versión](https://github.com/nox-traducciones/ys-memories-of-celceta/releases/latest) y descomprímelo dentro de la carpeta del juego (en Steam, clic derecho en el juego > **Administrar** > **Explorar archivos locales**).
-2. En la carpeta **Celceta-ESP**, ejecuta **install.sh**. En Steam Deck, en modo escritorio: clic derecho en install.sh > **Ejecutar en terminal**.
-3. Abre el juego con el idioma en inglés: el texto aparece en español.
+1. Descarga `Celceta-ESP-…-linux.tar.gz` de la [última versión](https://github.com/nox-traducciones/ys-memories-of-celceta/releases/latest).
+2. Descomprímelo dentro de la carpeta del juego, junto a `lang`.
+3. Entra en `Celceta-ESP` y ejecuta `install.sh`.
+4. Abre el juego con el idioma en **English** para verlo en español.
+
+- En Steam Deck (modo escritorio): clic derecho en `install.sh` > **Ejecutar en terminal**.
 
 </details>
 
 <details>
-<summary>Desinstalar, o si el juego se actualiza</summary>
+<summary>Desinstalar y actualizaciones</summary>
 
-1. El instalador guarda los archivos originales en `Celceta-ESP/backup/`: no borres esa carpeta antes de desinstalar.
-2. Para desinstalar, ejecuta **uninstall.bat** (Windows) o **uninstall.sh** (Linux): devuelve los archivos originales. Si algo quedó mal, en Steam: **Propiedades** > **Archivos instalados** > **Verificar integridad de los archivos del juego**.
-3. Si Steam actualiza el juego, la traducción se pierde: vuelve a ejecutar el instalador. Si los archivos del juego cambiaron, te avisa antes de seguir.
+- No borres `Celceta-ESP/backup/`: ahí se guardan los archivos originales.
+- Para desinstalar, ejecuta `uninstall.bat` (Windows) o `uninstall.sh` (Linux).
+- Si algo quedó mal, en Steam ve a **Propiedades** > **Archivos instalados** > **Verificar integridad de los archivos del juego**.
+- Si Steam actualiza el juego, vuelve a ejecutar el instalador (si los archivos cambiaron, te avisará antes de seguir).
 
 </details>
 <!-- /loc:install -->
